@@ -1,0 +1,27 @@
+.positions-cont{
+    background-color: blue;
+    height: 1200px;
+    /* z-index: -2; */
+}
+
+.circle{
+    border-radius: 50%;
+    height: 300px;
+    width: 300px;
+    background-color: red;
+    /* position: sticky; */
+    left: 10px;
+    bottom: 200px;
+    z-index: 100;
+
+
+}
+
+.circle-green{
+    border-radius: 50%;
+    height: 300px;
+    width: 300px;
+    background-color: green;
+    position: sticky;
+    top: 100px;
+}
